@@ -1,0 +1,1270 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.body{
+    width: 100%;
+}
+.image-slide1{
+    height: 100vh;
+    width: 100%;
+    background-image: url("../Images/image1.jpg");
+    background-repeat: no-repeat;
+    background-position: center ;
+    position: relative;
+    background-size: cover;
+}
+
+ .overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(43, 30, 23, 0.6) ;
+}
+
+.header{
+    height: 55px;
+    width: 100%;
+    background-color: hsl(4, 28%, 15%, 0.8);
+    color: #FDF3E7;
+    position: fixed;
+    border-radius: 4px;
+    z-index: 10; 
+
+}
+.fa-house{
+    height: 60px;
+    width: 100px;
+    font-size: 25px;
+     color: #fff8f1; 
+    padding-left: 25px;
+    padding-top: 15px;
+    cursor: pointer;
+}
+.input-serch{
+    width: 250px;
+    height: 35px;
+    border-radius: 50px;
+    background: #f5e8da;
+    color: #4b3832;
+    text-align: 30px;
+    position: relative;
+    position: absolute;
+    padding-left: 45px;
+    margin-top: 10px;
+    margin-left: -30px;
+    border: none;
+  
+}
+
+.fa-magnifying-glass{
+   
+    font-size: 20px;
+    color: #4b3832;
+    top: 18px;
+    margin-left: -10px;
+    position: absolute;
+}
+
+
+.list{
+    list-style: none;
+    float: right;
+    
+}
+
+.list li{
+    position: relative;
+    display: inline-block;
+    margin-top: 15px;
+    margin-left: 20px;
+    margin-right: 30px;
+    
+}
+
+.list li a {
+      color: #FDF3E7;
+    text-decoration: none;
+    text-transform: capitalize;
+    padding-bottom: 7px;
+    position: relative;
+}
+.list li a:hover {
+   color: #f2c299;
+  
+}
+.list li a:after {
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #c46a34;
+
+    opacity: 0;
+}
+
+.list li a:hover:after {
+    width: 100%;
+    opacity: 0.8;
+    transition: 0.5s;
+}
+
+
+
+.drobdown {
+    height: 150px;
+    width: 180px;
+    display: none;
+    position: absolute;
+    top: 25px;
+    left: 0;   
+    border-radius: 5px;
+    background: #fff8f1; 
+    color: #3e2c1c;   
+    list-style: none;
+    padding: 10px 0;
+    margin: 0;
+    border:none;
+    
+}
+.list li:hover .drobdown {
+    display: block;
+}
+
+.drobdown li {
+    display: block;
+    padding: 5px 10px;
+}
+.drobdown li a{
+  color: #3e2c1c;
+   
+ }
+
+.drobdown li a:hover {
+    color: #8d6e63;         
+    
+}
+
+
+.title-caffee22{
+    width: 50%;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50% ,-50%);
+    font-size: 100px;
+    text-transform: uppercase;
+     color: #FFFFFF;
+    position: absolute;  
+}
+
+
+.p-caffee{
+    width: 40%;
+    top: 48%;
+    left: 50%;
+    transform: translate(-50% ,-50%);
+    font-size: 16px;
+    text-align: center;
+    text-transform: capitalize;
+     color: hsl(30, 55%, 91%,0.9);
+    position: absolute;
+    line-height: 20px;
+    word-spacing: 3px;
+}
+
+.btn{
+    height: 50px;
+    width: 150px;
+    top: 65%;
+    transform: translate(-50% ,-50%);
+    font-size: 10px;
+    text-align: center;
+    text-transform: capitalize;
+    position: absolute;
+    font-size: 25px;
+    background-color: #d76a31;
+
+      color: #FFFFFF;
+    padding: 5px;
+    border: none;
+    border-radius: 10px;
+}
+.btn:hover {
+        background-color: #b25829;
+      color: #3E2C1C;  
+}
+.btn1-caffee{
+   
+   
+    left: 58%;
+   
+}
+.btn2-caffee{
+   
+    
+    left: 43%;
+    
+}
+
+/*------------------------------------------------------------------الصفحه الثانيه----------------------*/
+.slide2{
+    height: 100vh;
+    width: 100%;
+    background-color: #EADBC8;
+
+}
+.title-web{
+    text-align: center;
+    font-size: 45px;
+    color: #8B4B2B;
+    text-transform: capitalize;
+    word-spacing: 5px;
+    
+}
+
+.div-web{
+    height: 5px;
+    width: 10%;
+      background-color: #d9743d; 
+    margin: auto;
+    border-radius: 20px;
+}
+
+.contener{
+    width: 80%;
+    height: 500px;
+    margin: auto;
+    position: relative;
+}
+
+.main {
+    float: left;
+    width: 330px;
+    height: 300px;
+    margin-top: 80px;
+    margin-left: 60px;
+    border-radius: 10px;
+    background-color: #F8EFE7;
+    border: 1px solid #e4b889;
+    position: relative;
+    overflow: hidden;
+}
+.main::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    background-color: rgba(217, 160, 102, 0.08);
+    opacity: 0;
+    z-index: 1;
+}
+
+
+.main:hover::after {
+     width: 100%;
+    height: 100%;
+    opacity: 0.8;
+    background-color: rgba(217, 160, 102, 0.25);
+    opacity: 1;
+    transition: 1s;
+
+}
+
+.div1{
+     margin-left: 60px;
+    padding-top: 22px;
+}
+
+
+
+.div3{
+     margin-left: 60px;
+    
+}
+
+.title-coffe1{
+    text-align: center;
+    font-size: 25px;
+    color: #6F4E37; 
+    text-transform: capitalize;
+
+}
+.div1:hover .title-coffe1{
+ color:#cc6a37 ; 
+
+
+}
+.div2:hover .title-coffe1{
+    color:#cc6a37 ;  
+}
+.div3:hover .title-coffe1{
+   color: #c86b36;  
+}
+.title-caffee:hover{
+    color:#cc6a37 ; 
+
+}
+.fa-mug-saucer {
+    text-align: center;
+    color: rgba(107, 72, 44, 0.75);
+
+    font-size: 35px;
+    position: absolute;
+    top: 20px;     
+    left: 50%;
+     
+    transform: translateX(-50%);
+    
+}
+.div1:hover .fa-mug-saucer {
+     color: hsl(25, 34%, 33% ,1);
+
+}
+.fa-mug-hot{
+    color: rgba(107, 72, 44, 0.75);
+    font-size: 40px;
+    position: absolute;
+    top: 20px;     
+    left: 50%;
+    transform: translateX(-50%);
+
+}
+.div2:hover .fa-mug-hot{
+       color: hsl(25, 34%, 33% ,1);
+
+}
+.fa-plate-wheat{
+    color: rgba(107, 72, 44, 0.75);
+    font-size: 40px;
+    position: absolute;
+    top: 20px;     
+    left: 50%;
+    transform: translateX(-50%);
+
+
+}
+.div3:hover .fa-plate-wheat {
+      color: hsl(25, 34%, 33% ,1);
+
+}
+
+.p-coffe1{
+    text-align: center;
+    padding: 3px;
+    color: #7B5E57;
+    text-transform: capitalize;
+    word-spacing: 2px;
+   
+}
+
+.a-link{
+    
+    text-transform: capitalize;
+    text-decoration: none;
+    position: absolute;
+    top: 80%;  
+    left: 40%;
+    color: #C2652D;  
+    font-size: 18px;
+}
+
+
+/*///////////////////////////////////////////////الصفحه الثالثه/////////////////////////*/
+
+.slide3{
+    width: 100%;
+    height: 100vh;
+    background-color: #F3ECE4;
+     
+
+}
+
+.div-new{
+ 
+    height: 5px;
+    width: 10%;
+    background-color: #B8734F; 
+    margin: auto;
+    border-radius: 20px;
+}
+.title-new{
+    text-align: center;
+    font-size: 45px;
+    color: #5A3E2B;
+    text-transform: capitalize;
+    word-spacing: 6px;   
+}
+
+.big{
+    height: 500px;
+    width: 80%;
+    margin: 20px auto;
+    padding: 30px 0px;
+   
+    
+}
+.big div{
+    width: 300px;
+    height: 200px;
+    float: left;
+    text-align: center;
+    margin: 5px 40px;
+    border-radius: 8px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+   position: relative;
+
+}
+.oop * {
+    position: relative;
+    z-index: 2;
+}
+.oop::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(90, 62, 43, 0.25);
+    opacity: 1;
+    z-index: 1;
+    border-radius: 10px;
+}
+
+
+.oop:hover::after {
+     width: 100%;
+    height: 100%;
+    opacity: 1;
+    background-color:rgba(90, 62, 43, 0.45);
+   
+
+}
+.child1-img{
+    background-image: url("../Images/child1.jpg");
+  
+}
+.child2-img{
+    background-image: url("../Images/child2.jpg");
+}
+.child3-img{
+    background-image: url("../Images/child3.jpg");
+}
+.child4-img{
+    background-image: url("../Images/child4.jpg");
+}
+.child5-img{
+    background-image: url("../Images/child5.jpg");
+}
+.child6-img{
+    background-image: url("../Images/child6.jpg");
+}
+
+.h2-new{
+    text-align: center;
+    color: #FFF3E9;
+    text-transform: uppercase;
+    font-size: 30px;
+     visibility: hidden;
+}
+.big div:hover .h2-new{
+    visibility: visible;
+}
+.p-new{
+    text-align: center;
+    color: #F5E6DB;
+    text-transform: capitalize;
+    font-size: 20px;
+    visibility: hidden;
+}
+.big div:hover .p-new{
+    visibility: visible;
+}
+
+.fa-regular ,.fa-brands {
+   height: 40px;
+   width: 40px;
+   background-color: #FFF3E9;
+   color: #6F4E37;
+   font-size: 22px;
+   border-radius: 10px;
+   visibility: hidden;
+}
+
+.a-new i{
+    line-height: 40px;
+    
+}
+.big div:hover .fa-regular  {
+    visibility: visible;
+    
+}
+.big div:hover .fa-brands{
+    visibility: visible;
+}
+
+
+/*////////////////////////////////////////////////////////////////الصفحه الرابعه//////////////////////////////*/
+
+.slide4{
+    width: 100%;
+    height: 100vh;
+    background-color: #EADBC8;
+
+}
+.title1-offer{
+    text-align: center;
+    font-size: 45px;
+    color: #6F4E37;
+    text-transform: capitalize;
+    word-spacing: 5px;
+    
+}
+.div-offer{
+    height: 5px;
+    width: 10%;
+    background-color: #d9743d; 
+    border-radius: 20px;
+    margin: auto;
+}
+.contener-offer{
+    height: 500px;
+    width: 80%;
+    margin: 40px auto;
+    padding: 30px 0;
+   
+
+    
+}
+.offer{
+    width: 300px;
+    height: 200px;
+    float: left;
+    margin: 10px 50px;
+    border-radius: 8px;
+    position: relative;
+    border: 2px solid  #e4b889;
+    background-color: #fff7f0;
+   
+
+}
+.contener-offer i{
+    font-size: 35px;
+    color: #d9743d;
+    margin-left: 10px;
+    
+   
+}
+.title2-offer{
+    font-size: 20px;
+    color: #5A3E2B;
+    margin-left: 60px;
+    margin-top: -30px;
+    text-transform: capitalize;
+}
+
+.p-coffe1{
+    font-size: 16px;
+    color: #8B6D5C;
+    margin-left: 50px;
+    margin-right: 10px;
+    text-transform: capitalize;
+}
+.offer::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    background-color:rgba(217, 160, 102, 0.08);
+    visibility: hidden;
+    z-index: 2;
+    opacity: 0;
+    border-radius: 10px;
+}
+
+
+.offer:hover::after{
+     width: 100%;
+    height: 100%;
+    opacity: 1;
+    background-color:rgba(217, 160, 102, 0.25);
+   visibility: visible;
+   transition: 0.5s;
+}
+.offer:hover .title2-offer {
+    color: #8B3E2F; 
+}
+
+.offer:hover .p-coffe1 {
+    color: #D27C4D; 
+   
+}
+
+.offer:hover i {
+    color: #d9743d; 
+ 
+}
+
+/*////////////////////////////////////الصفحه الخامسه////////////////////////////////////////////////////*/
+.slide5{
+    width: 100%;
+    height: 100vh;
+    background-color: #EFE6DA;
+    position: relative;
+   
+}
+.title1-us{
+    font-size: 50px;
+    color: #6F4E37;
+   margin-left: 100px;
+  margin-top:  100px;
+}
+.div1-us{
+     height: 5px;
+    width: 5%;
+    background-color: #d9743d; 
+    margin-left: 110px;
+    border-radius: 20px;
+}
+.p-us{
+    margin-left: 100px;
+    font-size: 20px;
+    color:  #8C6B5F;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+   
+}
+.span-new{
+    font-size: 17px;
+    margin-left: 100px;
+    color: #715240;
+}
+.image-us{
+    height: 470px;
+    width: 300px;
+    position: absolute;
+    right: 130px;
+    top: 150px;
+    border-radius: 6px;
+}
+.cr-1{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 5px;
+}
+.di1{
+ margin-left: 1200px;
+  
+}
+.di1{
+ background-color: #A45A3D;
+}
+.di2,.di3{
+    background-color: #6F4E37;
+}
+.di2:hover{
+    background-color: #A45A3D;
+}
+.di3:hover{
+    background-color: #A45A3D;
+}
+/*///////////////////////////////////////////////////////////الصفحه السادسه///////////////////////////*/
+
+.div-imag{
+    width: 100%;
+    height: 400px;
+    background-image: url(../Images/ccc.jpg);
+    position: relative;
+    background-repeat: no-repeat;
+    background-position: center ;
+    background-attachment: fixed;
+    background-size: cover;    
+    text-align: center; 
+}
+
+.icon{
+    width: 80%;
+    height: 350px;
+    display: flex; 
+    align-items: center; 
+    margin: auto;   
+}
+.icon1, .icon2, .icon3, .icon4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    color:  #F8F4E1;
+    padding: 70px;
+    margin-left: 50px;
+}
+.ic{
+   font-size: 50px;
+   color:  #fffdfb;
+  margin-bottom: 10px;
+}
+
+.icon h2{
+    font-size: 20px;
+    color:#D4A373;
+}
+.icon span {
+    font-size: 16px;
+    color: #FFFFFF;
+   
+}
+
+
+/*////////////////////////////////////////////////الصفحه السابعه ////////////////////////////////////*/
+
+
+.slide7{
+    width: 100%;
+    height: 100vh;
+    background-color: #EFE6DA;
+    position: relative; 
+}
+
+.div-team{
+    height: 5px;
+    width: 10%;
+    background-color: #D9743D;
+    border-radius: 20px;
+    margin: auto;
+}
+
+.title-team{
+    text-align: center;
+    font-size: 45px;
+    color: #8B4B2B;
+    text-transform: capitalize;
+    word-spacing: 5px;
+    
+}
+
+.contener-team{
+    width: 80%;
+    height: 500px;
+    margin: auto;
+    position: relative;
+}
+
+.team{
+    float: left;
+    width: 330px;
+    height: 400px;
+    margin-top: 80px;
+    margin-left: 60px;
+    border-radius: 10px;
+    background-color: #F8EFE7; 
+    border: 1px solid #E4B889; 
+    position: relative;
+    overflow: hidden;
+}
+.team::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background-color: hsl(21, 67%, 55%,0.5);
+    opacity: 1;
+    z-index: 2;
+    transition: height 1s  ;
+    
+}
+.team:hover .circle {
+    border-color: #8B4B2B;}
+.team:hover::after {
+    width: 100%;
+    height: 100%;
+    background-color:hsl(21, 67%, 55%,0.5);
+    transition: 1s;
+    opacity: 1;
+   
+}
+
+.contener-team h4{
+    font-size: 20px;
+    text-align: center;
+    color: #8B4B2B;
+}
+
+.circle{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+     background-color: #EFE6DA; 
+    border:  1px solid #D9743D;
+    margin: auto;
+    text-align: center;
+}
+
+.circle h3{
+    color: #D9743D;
+    font-size: 30px;
+   
+}
+.circle span{
+    font-size:20px ;
+    color:  #8B4B2B;
+}
+
+.contener-team h2{
+    font-size: 20px;
+    color: #A44E1F;
+    text-align: center;
+}
+
+.contener-team button{
+    margin-left: 100px;
+    margin-top: 10px;
+    font-size: 20px;
+    padding: 5px;
+    border-radius: 3px;
+    background-color: #D9743D;
+    color: white;
+    border: 1px solid  #D9743D;
+}
+
+
+/*////////////////////////////////////////////////  الصفحه  الثامنه////////////////////////////////////*/
+
+.div-imag2 {
+    background-image: url(../Images/ccc.jpg);
+    width: 100%;
+    min-height: 400px; 
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    text-align: center;
+   
+}
+.iv {
+    width: 500px;
+    height: 300px;
+    display: inline-block;
+    padding: 40px 30px;
+}
+
+.profile {
+    display: flex;             
+    text-align: left;        
+}
+
+.pic {
+    background-image: url(../Images/im.jpg);
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+    margin-right: 10px; 
+    margin-top: 50px;    
+}
+.pic1{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: top;
+    margin-right: 10px;  
+    margin-top: 50px;
+    background-image: url(../Images/im1.jpg);   
+}
+.info {
+    display: inline-block;
+    margin-top: 80px;
+    
+}
+
+.iv h2 {
+    margin:  5px ;      
+    font-size: 28px;
+    color:#F3E5AB;
+    word-spacing: 2px;
+    letter-spacing: 1px;
+}
+.iv span {
+    display: block;            
+    font-size: 18px;
+    color: #df8d3a;
+}
+
+.iv p {
+    color: #F8F9F3;
+    margin-top: 20px;
+    text-transform: capitalize;
+    text-align: left; 
+    line-height: 1.5; 
+}
+
+/*/////////////////////////////////////الصفحه التاسعه/////////////////////////////////////////*/
+  .slide9{
+    width: 100%;
+    height: 100vh;
+    background-color: #EFE6DA;
+    position: relative;
+}
+
+.div-our{
+    height: 5px;
+    width: 10%;
+    background-color: #D9743D;
+    border-radius: 20px;
+    margin: auto;
+}
+
+.title-our{
+    text-align: center;
+    font-size: 45px;
+    color: #8B4B2B;
+    text-transform: capitalize;
+    word-spacing: 5px;
+    
+}
+.contener-our{
+    width: 80%;
+    height: 500px;
+    margin: auto;
+    position: relative;
+}
+
+
+.our{
+    float: left;
+    width: 330px;
+    height: 360px;
+    margin-top: 80px;
+    margin-left: 60px;
+    border-radius: 10px;
+    background-color: #F8EFE7; 
+    border: 1px solid #E4B889; 
+    position: relative;
+    overflow: hidden;
+}
+
+
+.our1 , .our2 , .our3 {
+    width: 300px;
+    height: 200px;
+    margin: 20px auto;
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+}
+
+.our1{ background-image: url(../Images/boy1.jpg); }
+.our2{ background-image: url(../Images/boy2.jpg); }
+.our3{ background-image: url(../Images/boy3.jpg); }
+
+
+.fa-facebook-f, .fa-linkedin-in, .fa-twitter {
+    height: 40px;
+    width: 40px;
+    background-color: #e4dbd3;
+    color: #f06400;
+    font-size: 20px; 
+    display: flex;      
+    border-radius: 0px;
+    text-align: center;   
+}
+
+
+.RUN {
+    height: 40px;
+    width: 40px;
+    position: relative;
+    margin-left: 260px;
+    z-index: 10;  
+}
+
+.RUN i{
+    line-height: 40px;
+}
+
+.our:hover .fa-facebook-f, 
+.our:hover .fa-linkedin-in, 
+.our:hover .fa-twitter {
+    visibility: visible;
+}
+
+
+.our::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background-color: hsl(21, 67%, 55%,0.5);
+    opacity: 1;
+    z-index: 20;
+    transition: height 1s;
+    
+}
+
+.contener-our h2{
+    font-size: 28px;
+    color: #8B4B2B;
+    text-align: center;
+}
+
+.contener-our p{
+    font-size: 18px;
+    color: #A44E1F;
+    text-align: center;
+    margin-top: 8px;
+}
+
+
+.our:hover::after{
+    height: 100%;
+}
+
+.our:hover h2{
+    color: #D9743D;
+}
+
+.our:hover p{
+    color: #f06400;
+}
+
+
+/*/////////////////////////////////// الصفحه العاشره////////////////////////////////////////*/
+.slide10 {
+    width: 100%;
+    height: 100vh;
+    background-color: #EADBC8;
+    position: relative;
+}
+
+.div-recent {
+    height: 5px;
+    width: 10%;
+    background-color: #D9743D;
+    border-radius: 20px;
+    margin: auto;
+}
+
+.title-recent {
+    text-align: center;
+    font-size: 45px;
+    color: #8B4B2B;
+    text-transform: capitalize;
+    word-spacing: 5px;
+}
+
+.contener-recent {
+    width: 80%;
+    height: 600px;
+    margin: auto;
+    position: relative;
+}
+
+.recent {
+    float: left;
+    width: 330px;
+    height: 550px;
+    margin-top: 30px;
+    margin-left: 60px;
+    border-radius: 10px;
+    background-color: #F8EFE7;
+    border: 1px solid #E4B889;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+
+.recent1 {
+    width: 250px;
+    height: 300px;
+    margin: 20px auto;
+    border-radius: 6px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    z-index: 2;
+}
+
+.oor1 { background-image: url(../Images/boy1.jpg); }
+.oor2 { background-image: url(../Images/gi.jpg); }
+.oor3 { background-image: url(../Images/boy3.jpg); }
+
+.uu {
+    height: 40px;
+    width: 300px;
+    margin: 10px auto;
+    display: flex;
+    text-align: center;
+    position: relative;
+    z-index: 5;
+}
+
+
+.ok {
+    display: flex;
+    font-size: 18px;
+    color: #8B5E3C;
+    margin-top: 10px;
+    margin-left: 15px;
+}
+
+.bb{
+    height: 20px;
+    width: 30px;
+    color:#f06400;
+    font-size: 20px;
+    margin-right: 6px;
+    line-height: 30px;
+    visibility: visible;
+    cursor: pointer;
+    background-color:#F8EFE7;
+}
+
+.recent:hover .bb {
+   background-color:  hsla(21, 100%, 41%, 0);
+}
+
+.ok i{
+    line-height: 20px;
+}
+
+.recent::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background-color: hsla(21, 100%, 41%, 0.5);
+    transition: height 0.5s;
+    z-index: 1;
+}
+
+.recent:hover::after {
+    height: 100%;
+}
+
+.ti {
+    font-size: 25px;
+    color: #715240;
+    position: relative;
+    z-index: 2;
+    margin-top: 10px;
+}
+
+.rti {
+    display: block;
+    padding: 0 15px;
+    color:#A44E1F;
+    font-size: 14px;
+    position: relative;
+    z-index: 2;
+}
+
+.link {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    color:#715240;
+    font-size: 18px;
+    position: relative;
+    z-index: 2;
+    font-weight: bold;
+}
+.recent:hover .ti {
+    color: #D9743D; 
+}
+
+.recent:hover .rti{
+     color: #f06400;
+}
+.recent:hover .link {
+  color: #D9743D;  
+}
+
+
+ /*///////////////////////////////////////////////////  اخر صفحه////////////////////////////////////////////////////*/
+
+
+
+.slide11{
+    width: 100%;
+    height: 350px;
+    background-color: #EFE6DA;
+
+}
+
+.co{
+    height: 200px;
+    width: 300px;
+    background-image: url(../Images/co.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    margin:auto ;
+    border-radius: 10px;
+}
+.div55{
+    height: 65px;
+    width: 400px;
+    margin: auto;
+
+}
+ .o1{
+    display: inline-block;
+ }
+.o1 i{
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    margin-left: 3px;
+    position: relative;
+    z-index: 30px;
+}
+
+.parag{
+    text-align: center;
+    font-size: 16px;
+    color: #6D4C41;
+    text-transform: capitalize;
+}
+
+.yy{
+    height: 60px;
+    width: 60px;
+    color: #F9F4EF;
+    background-color: #6D4C41;
+    font-size: 40px; 
+    display: flex;      
+    text-align: center;   
+    visibility: visible;
+ 
+}
+.o1:hover i{
+    background-color: #C08552;
+    color: #FFFFFF;
+}
+.o1 i{
+    line-height: 60px;
+}
+
+
